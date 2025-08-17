@@ -1,0 +1,108 @@
+[versions]
+agp = "8.8.0"
+android-compileSdk = "35"
+android-minSdk = "24"
+android-targetSdk = "35"
+androidx-activity = "1.10.1"
+androidx-appcompat = "1.7.1"
+androidx-core = "1.16.0"
+androidx-espresso = "3.6.1"
+androidx-lifecycle = "2.9.1"
+androidx-testExt = "1.2.1"
+composeHotReload = "1.0.0-beta04"
+composeMultiplatform = "1.8.2"
+junit = "4.13.2"
+kotlin = "2.2.0"
+kotlinx-coroutines = "1.10.2"
+ktor = "3.2.2"
+logback = "1.5.18"
+ksp = "2.2.0-2.0.2"
+hilt = "2.57"
+material = "1.12.0"
+navCompose = "2.9.0-beta04"
+voyager = "1.1.0-beta02"
+koin = "4.0.3"
+koinCompiler = "2.1.0"
+kotlinStdlib = "2.2.0"
+runner = "1.5.2"
+core = "1.5.0"
+coil = "3.1.0"
+uiBackhandler = "1.7.9"
+
+[libraries]
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+kotlin-testJunit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+junit = { module = "junit:junit", version.ref = "junit" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidx-core" }
+androidx-testExt-junit = { module = "androidx.test.ext:junit", version.ref = "androidx-testExt" }
+androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "androidx-espresso" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidx-appcompat" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidx-activity" }
+androidx-lifecycle-viewmodelCompose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-runtimeCompose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose", version.ref = "androidx-lifecycle" }
+kotlinx-coroutinesSwing = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-swing", version.ref = "kotlinx-coroutines" }
+logback = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+ktor-serverCore = { module = "io.ktor:ktor-server-core-jvm", version.ref = "ktor" }
+ktor-serverNetty = { module = "io.ktor:ktor-server-netty-jvm", version.ref = "ktor" }
+ktor-serverTestHost = { module = "io.ktor:ktor-server-test-host-jvm", version.ref = "ktor" }
+
+#Additional  Compose Multiplatform
+#Remove this if backhandler already added to multiplatform
+ui-backhandler = {group = "org.jetbrains.compose.ui",name="ui-backhandler",version.ref = "composeMultiplatform"}
+
+#Material
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+#Navigation
+androidx-navigation = { group = "org.jetbrains.androidx.navigation", name = "navigation-compose", version.ref = "navCompose" }
+
+#Dagger Hilt
+hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hilt-compiler = { group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "hilt" }
+
+#voyager
+voyager-navigator = {group = "cafe.adriel.voyager",name = "voyager-navigator", version.ref="voyager"}
+voyager-koin = {group = "cafe.adriel.voyager",name = "voyager-koin", version.ref="voyager"}
+
+#Koin
+koin-core = {group = "io.insert-koin", name = "koin-core", version.ref = "koin"}
+#koin-compose = {group = "io.insert-koin", name = "koin-androidx-compose",version.ref="koin"}
+koin-annotation = {group = "io.insert-koin", name = "koin-annotations",version.ref="koinCompiler"}
+koin-ksp-compiler = {group = "io.insert-koin",name = "koin-ks-compiler",version.ref="koinCompiler"}
+
+#Koin Compose
+koin-compose = {group ="io.insert-koin", name = "koin-compose",version.ref="koin"}
+koin-compose-viewmodel = {group ="io.insert-koin", name = "koin-compose-viewmodel",version.ref="koin"}
+#koin-compose-viewmodel-navigation = {group ="io.insert-koin", name = "koin-compose-viewmodel-navigation",version.ref="koin"}
+
+#component
+fuee-component = {group ="com.fue.fuecomponent", name="component"}
+#fue-component = {group="com.fue.component",name = "component"}
+
+kotlin-stdlib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib", version.ref = "kotlinStdlib" }
+androidx-runner = { group = "androidx.test", name = "runner", version.ref = "runner" }
+androidx-core = { group = "androidx.test", name = "core", version.ref = "core" }
+
+#Coil
+coil-compose = {group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil"}
+coil-network = {group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coil"}
+
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+androidLibrary = { id = "com.android.library", version.ref = "agp" }
+composeHotReload = { id = "org.jetbrains.compose.hot-reload", version.ref = "composeHotReload" }
+
+composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlinJvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+ktor = { id = "io.ktor.plugin", version.ref = "ktor" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+
+#KSP
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+
+#Dagger hilt
+hilt-android = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+android-lint = { id = "com.android.lint", version.ref = "agp" }
+
